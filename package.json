@@ -1,0 +1,11 @@
+{
+  "name": "acme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check.ts"
+  },
+  "dependencies": {
+    "readerly": "^0.1.1"
+  }
+}
