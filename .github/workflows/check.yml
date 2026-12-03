@@ -10,5 +10,5 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
-      - run: npm install
+      - run: npm ci
       - run: node check.ts
