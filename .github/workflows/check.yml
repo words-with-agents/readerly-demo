@@ -12,3 +12,4 @@ jobs:
           node-version: 24
       - run: npm install
       - run: node check.ts
+      - run: npm run check:doctor

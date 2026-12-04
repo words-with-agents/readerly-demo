@@ -3,9 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node check.ts"
+    "check": "node check.ts",
+    "check:doctor": "vite-doctor . --strict --max-warnings 0"
   },
   "dependencies": {
     "readerly": "^0.1.1"
+  },
+  "devDependencies": {
+    "vite-doctor": "^0.3.3"
   }
 }
